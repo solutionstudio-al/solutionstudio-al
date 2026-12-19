@@ -6,9 +6,9 @@ Solution Studio is a web studio in Vlorë, Albania. We build websites, booking f
 
 ## Open source
 
-<a href="https://noelzeka777-max.github.io/tiny-tools/"><img src="https://raw.githubusercontent.com/noelzeka777-max/tiny-tools/main/assets/banner.png" alt="Tiny Tools: twelve small free tools for small business websites" width="100%"></a>
+<a href="https://solutionstudio-al.github.io/tiny-tools/"><img src="https://raw.githubusercontent.com/solutionstudio-al/tiny-tools/main/assets/banner.png" alt="Tiny Tools: twelve small free tools for small business websites" width="100%"></a>
 
-**[Tiny Tools](https://github.com/noelzeka777-max/tiny-tools)** does the small jobs a business website needs: QR codes, smaller photos, WhatsApp links and bookings, icons, structured data. No sign-up, and nothing is uploaded. **[Open the tools](https://noelzeka777-max.github.io/tiny-tools/)**
+**[Tiny Tools](https://github.com/solutionstudio-al/tiny-tools)** does the small jobs a business website needs: QR codes, smaller photos, WhatsApp links and bookings, icons, structured data. No sign-up, and nothing is uploaded. **[Open the tools](https://solutionstudio-al.github.io/tiny-tools/)**
 
 ## Selected work
 
