@@ -1,19 +1,46 @@
-# Solution Studio
+<a href="https://solution-studio-web.vercel.app"><img src="assets/banner.png" alt="Solution Studio: websites and business systems. Vlorë, Albania." width="100%"></a>
 
-A web studio in Vlorë, Albania. We build websites, landing pages and business systems for restaurants, hotels, barbers, shops and tour companies along the coast.
+Solution Studio is a web studio in Vlorë, Albania. We build websites, booking flows and business systems for restaurants, hotels, barbers, shops and tour companies along the coast.
 
-**[solution-studio-web.vercel.app](https://solution-studio-web.vercel.app)** · [Portfolio](https://solution-studio-web.vercel.app/en/portfolio) · [Questions and prices](https://solution-studio-web.vercel.app/en/faq)
+**[Website](https://solution-studio-web.vercel.app/en)** &nbsp;·&nbsp; **[Portfolio](https://solution-studio-web.vercel.app/en/portfolio)** &nbsp;·&nbsp; **[Questions and prices](https://solution-studio-web.vercel.app/en/faq)** &nbsp;·&nbsp; **[Contact](https://solution-studio-web.vercel.app/en/contact)**
 
 ## Open source
 
-- **[tiny-tools](https://github.com/noelzeka777-max/tiny-tools)**: twelve small free tools for small business websites. QR codes, image compression, WhatsApp links and bookings, favicons, structured data. Everything runs in the browser. [Try them](https://noelzeka777-max.github.io/tiny-tools/).
+<a href="https://noelzeka777-max.github.io/tiny-tools/"><img src="https://raw.githubusercontent.com/noelzeka777-max/tiny-tools/main/assets/banner.png" alt="Tiny Tools: twelve small free tools for small business websites" width="100%"></a>
 
-Client work stays in private repositories. Live sites are in the portfolio.
+**[Tiny Tools](https://github.com/noelzeka777-max/tiny-tools)** does the small jobs a business website needs: QR codes, smaller photos, WhatsApp links and bookings, icons, structured data. No sign-up, and nothing is uploaded. **[Open the tools](https://noelzeka777-max.github.io/tiny-tools/)**
 
-## Works with
+## Selected work
 
-Next.js · TypeScript · Tailwind CSS · Supabase · Vercel
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://old-town-barbers-preview.vercel.app/"><img src="assets/old-town-barbers.jpg" alt="Old Town Barbers screenshot" width="100%"></a><br>
+      <b><a href="https://old-town-barbers-preview.vercel.app/">Old Town Barbers</a></b><br>Barbershop website in Albanian and English. Booking ends in a WhatsApp message.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pasta-elidoni.vercel.app/"><img src="assets/pasta-elidoni.jpg" alt="Pasta Elidoni screenshot" width="100%"></a><br>
+      <b><a href="https://pasta-elidoni.vercel.app/">Pasta Elidoni</a></b><br>Fresh pasta shop. The basket sends the order on WhatsApp.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://straik-the-barber-preview.vercel.app/"><img src="assets/straik-the-barber.jpg" alt="Straik the Barber screenshot" width="100%"></a><br>
+      <b><a href="https://straik-the-barber-preview.vercel.app/">Straik the Barber</a></b><br>One-page barbershop website with a before-and-after slider.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://solution-studio-web.vercel.app/en/prototypes"><img src="assets/aurelia-calendar.jpg" alt="Aurelia Drive screenshot" width="100%"></a><br>
+      <b><a href="https://solution-studio-web.vercel.app/en/prototypes">Aurelia Drive</a></b><br>Our own car rental system: bookings, fleet and payments. Working prototype.
+    </td>
+  </tr>
+</table>
+
+Client code stays in private repositories.
+
+## What we use
+
+Next.js, TypeScript, Tailwind CSS, Supabase and Vercel. Plain HTML, CSS and JavaScript when that is enough.
 
 ## Shqip
 
-Studio web në Vlorë. Ndërtojmë faqe web, landing page dhe sisteme për biznese, nga 5.000 lekë në muaj. [Na shkruani](https://solution-studio-web.vercel.app/kontakt).
+Solution Studio është studio web në Vlorë. Ndërtojmë faqe web, rezervime dhe sisteme për biznese. [Shikoni punët](https://solution-studio-web.vercel.app/portofoli) ose [na shkruani](https://solution-studio-web.vercel.app/kontakt).
