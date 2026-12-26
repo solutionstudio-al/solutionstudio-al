@@ -4,6 +4,8 @@ Solution Studio is a web studio in Vlorë, Albania. We build websites, booking f
 
 **[Website](https://solution-studio-web.vercel.app/en)** &nbsp;·&nbsp; **[Portfolio](https://solution-studio-web.vercel.app/en/portfolio)** &nbsp;·&nbsp; **[Questions and prices](https://solution-studio-web.vercel.app/en/faq)** &nbsp;·&nbsp; **[Contact](https://solution-studio-web.vercel.app/en/contact)**
 
+Find us on: [Google Business Profile (verified)](https://www.google.com/maps?cid=3811947093870902437) &nbsp;·&nbsp; [Profi (verified)](https://profi.al/solution-studio) &nbsp;·&nbsp; [Instagram](https://instagram.com/solutionsal.official) &nbsp;·&nbsp; [All links](https://solution-studio-web.vercel.app/en/links)
+
 ## Open source
 
 <a href="https://solutionstudio-al.github.io/tiny-tools/"><img src="https://raw.githubusercontent.com/solutionstudio-al/tiny-tools/main/assets/banner.png" alt="Tiny Tools: twelve small free tools for small business websites" width="100%"></a>
